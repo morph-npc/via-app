@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
+import 'features/auth/presentation/screens/login_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const ViaApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ViaApp extends StatelessWidget {
+  const ViaApp({super.key});
 
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'Via App',
       theme: ThemeData(
         // This is the theme of your application.
         //
@@ -30,7 +31,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const LoginScreen(),
     );
   }
 }
